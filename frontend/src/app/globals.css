@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark theme by default */
+  --bg: 10 11 13;
+  --panel: 18 20 24;
+  --text: 231 233 234;
+  --muted: 165 171 179;
+  --border: 42 46 55;
+  --brand: 255 69 0; /* Reddit orange */
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+
